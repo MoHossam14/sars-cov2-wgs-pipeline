@@ -16,7 +16,7 @@ End-to-end viral whole-genome sequencing (WGS) workflow executed on real paired-
 - **Coverage:** Mean depth **200.3x** (median 175.0x, max 797x); **99.74%** >= 1x, **97.70%** >= 10x.
 - **High-confidence variants:** **10 PASS SNPs**, **0 PASS Indels**.
 
-<img src="results/coverage_and_variants.png" width="760" />
+<img src="results/coverage_and_variants_R.png" width="760" />
 
 ## Detected High-Confidence SNPs (`FILTER=PASS`)
 | POS | REF | ALT | QUAL | DP | Notable Hallmark |
