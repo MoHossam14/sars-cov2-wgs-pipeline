@@ -1,0 +1,19 @@
+# Raw and cleaned FASTQ files
+data/raw/*.fastq.gz
+data/clean/*.fastq.gz
+
+# BWA and SAMtools index files
+data/ref/*.amb
+data/ref/*.ann
+data/ref/*.bwt
+data/ref/*.fai
+data/ref/*.pac
+data/ref/*.sa
+
+# Alignment BAM/BAI and large per-base depth file
+results/bam/
+results/depth.tsv
+
+# FastQC zip archives
+qc/before/*.zip
+qc/after/*.zip
